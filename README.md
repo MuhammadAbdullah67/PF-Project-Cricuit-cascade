@@ -4,7 +4,7 @@
 
 Circuit Cascade is a C++ console-based puzzle game in which players rotate and swap wire tiles to create electrical connections between a power source and batteries. The objective is to activate batteries, earn points, and reach the target score before running out of moves.
 
-## 🎮 Game Features
+##  Game Features
 
 - **8×8 Game Grid:** Play on an 8×8 board filled with different wire tiles.
 - **Three Levels:** Choose between First Spark, Twin Cells, and Power Grid.
@@ -16,7 +16,7 @@ Circuit Cascade is a C++ console-based puzzle game in which players rotate and s
 - **Move Limit:** Complete each level using the available moves.
 - **High Scores:** Save and view the top five scores.
 
-## 🧩 How to Play
+##  How to Play
 
 1. Select **Play** from the main menu.
 2. Enter your player name.
@@ -26,7 +26,7 @@ Circuit Cascade is a C++ console-based puzzle game in which players rotate and s
 6. Activate batteries to earn points and trigger cascades.
 7. Reach the target score before running out of moves.
 
-## 🎯 Controls
+##  Controls
 
 | Command | Description |
 |---|---|
@@ -42,7 +42,7 @@ Circuit Cascade is a C++ console-based puzzle game in which players rotate and s
 - `D` = Down
 - `L` = Left
 
-## ⚡ Levels
+##  Levels
 
 | Level | Name | Moves | Target Score | Hints |
 |---|---|---:|---:|---:|
@@ -50,14 +50,14 @@ Circuit Cascade is a C++ console-based puzzle game in which players rotate and s
 | 2 | Twin Cells | 22 | 1000 | 3 |
 | 3 | Power Grid | 20 | 1800 | 2 |
 
-## 🏆 Scoring System
+##  Scoring System
 
 - Each powered wire tile earns **10 points** multiplied by the current cascade multiplier.
 - Each activated battery earns **100 points**.
 - The cascade multiplier increases with each stage, up to **×3**.
 - Completing a level gives an additional **10 points for every remaining move**.
 
-## 💻 Technologies Used
+##  Technologies Used
 
 - **Programming Language:** C++
 - **Libraries:** iostream, fstream, iomanip, string, cstring, ctime, cstdlib, and cctype.
@@ -71,7 +71,7 @@ Circuit Cascade is a C++ console-based puzzle game in which players rotate and s
   - Random number generation
   - Queue-based traversal for circuit connections
 
-## 🚀 How to Run
+##  How to Run
 
 1. Download or clone this repository.
 2. Open the project in **Microsoft Visual Studio**.
@@ -81,7 +81,7 @@ Circuit Cascade is a C++ console-based puzzle game in which players rotate and s
 
 The game uses `highscores.txt` to store high-score information. The file is read when the game starts and updated when a qualifying score is achieved.
 
-## 👨‍💻 Project Purpose
+##  Project Purpose
 
 Circuit Cascade was developed as a programming project to demonstrate the practical use of fundamental C++ concepts. It combines arrays, file handling, functions, input validation, and problem-solving in an interactive puzzle game.
 
